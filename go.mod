@@ -1,6 +1,6 @@
 module github.com/USA-RedDragon/fah-dashboard
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/USA-RedDragon/configulator/v2 v2.6.5
